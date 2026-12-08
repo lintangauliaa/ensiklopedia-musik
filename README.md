@@ -2,7 +2,7 @@
 
 Proyek ini merupakan karya Tugas Akhir untuk mata kuliah **Sistem Multimedia**. Website ini menyajikan pengalaman interaktif berbasis web untuk mengenalkan berbagai alat musik tradisional Nusantara menggunakan visualisasi 3D, sampel audio interaktif, peta budaya, dan kuis.
 
-🌐 **Live Demo:** (https://lintangauliaa.github.io/ensiklopedia-musik/)/
+🌐 **Live Demo:** (https://lintangauliaa.github.io/ensiklopedia-musik)
 
 ---
 
